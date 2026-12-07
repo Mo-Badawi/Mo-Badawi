@@ -14,7 +14,7 @@ I write test plans, test cases, RTMs and bug reports, and I build automation sui
 | [**OrangeHRM Automation**](https://github.com/Mo-Badawi/OrangeHRM_Automation_Testing) | Selenium test suite for the OrangeHRM Admin module, plus a full QA documentation set | Java · Selenium · TestNG · Maven |
 | [**Tasks.org Mobile Automation**](https://github.com/Mo-Badawi/TasksOrg-Mobile-Automation-Testing) | Appium UI automation for an Android to-do app | Java · Appium · TestNG |
 | [**Contact List API Testing**](https://github.com/Mo-Badawi/Contact-List-API-Testing) | Postman tests for a REST API: auth, CRUD, negative cases | Postman |
-| [**ShihabVet Manual Testing**](https://github.com/Mo-Badawi/Software-Quality-Assurance/tree/main/ShihabVet-Manual-Testing) | Full manual QA cycle for an e-commerce store: 64 test cases, 17 defects | SRS · Test Plan · RTM |
+| [**ShihabVet Manual Testing**](https://github.com/Mo-Badawi/ShihabVet-Manual-Testing) | Full manual QA cycle for an e-commerce store: 64 test cases, 17 defects | SRS · Test Plan · RTM |
 | [**QA Portfolio Hub**](https://github.com/Mo-Badawi/Software-Quality-Assurance) | Overview of all my QA work and skills | — |
 
 ## 💻 Web Projects
