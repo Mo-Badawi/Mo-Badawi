@@ -3,7 +3,7 @@
 **QA Engineer** working in manual and automation testing (web, mobile and API), and a front-end developer in progress.
 I write test plans, test cases, RTMs and bug reports, and I build automation suites with **Selenium**, **Appium**, **Postman** and **Cypress**.
 
-📍 Palestine · 💼 [LinkedIn](https://linkedin.com/in/mohammadadbadawi) · 📧 [mohammadadbadawi@gmail.com](mailto:mohammadadbadawi@gmail.com) · 🌐 [Portfolio](https://mo-badawi.github.io/portfolio/)
+📍 Palestine · 💼 [LinkedIn](https://linkedin.com/in/badawi-mohammad) · 📧 [mohammadadbadawi@gmail.com](mailto:mohammadadbadawi@gmail.com) · 🌐 [Portfolio](https://mo-badawi.github.io/portfolio/)
 
 ---
 
