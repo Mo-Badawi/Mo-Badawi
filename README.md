@@ -24,9 +24,7 @@ I write test plans, test cases, RTMs and bug reports, and I build automation sui
 | [**Sarman**](https://github.com/Mo-Badawi/sarman) | Interactive Turkish course (A0–C2) with Arabic, English and Turkish interfaces | [▶ Demo](https://mo-badawi.github.io/sarman/) |
 | [**Sakan**](https://github.com/Mo-Badawi/Sakan) | Short-term student housing in Palestine: book a room near campus by the night or week | [▶ Demo](https://mo-badawi.github.io/Sakan/) |
 | [**Exam Hall English**](https://github.com/Mo-Badawi/exam-hall) | English exam preparation with lessons, a daily plan and three full mock exams | [▶ Demo](https://mo-badawi.github.io/exam-hall/) |
-| [**Al Sharq Hubs**](https://github.com/Mo-Badawi/Al-Sharq-Hubs) | Youth hubs, their events, QR check-in and an activity leaderboard | [▶ Demo](https://mo-badawi.github.io/Al-Sharq-Hubs/) |
 | [**Rihla**](https://github.com/Mo-Badawi/rihla) | Travel milestone app that starts with 117 places in Istanbul | [▶ Demo](https://mo-badawi.github.io/rihla/) |
-| [**Awasir**](https://github.com/Mo-Badawi/awasir) | Cultural exchange site with an interactive map, country cards and a dialect dictionary | [▶ Demo](https://mo-badawi.github.io/awasir/) |
 | [**Sporelight**](https://github.com/Mo-Badawi/sporelight) | Pixel-art browser platformer for phone and PC | [▶ Demo](https://mo-badawi.github.io/sporelight/) |
 | [**Study Night – Testing & Optimization**](https://github.com/Mo-Badawi/Front-End-Web-Development) | Mocha unit tests, Cypress E2E tests and a Parcel/Gulp build for a flashcard app | — |
 | [**Data Structure Course**](https://github.com/Mo-Badawi/Data-Structure) | Data structures course from zero to hero | [▶ Demo](https://mo-badawi.github.io/Data-Structure/) |
