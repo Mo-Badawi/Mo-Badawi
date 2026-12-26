@@ -23,12 +23,10 @@ I write test plans, test cases, RTMs and bug reports, and I build automation sui
 |---------|-------------|------|
 | [**Sarman**](https://github.com/Mo-Badawi/sarman) | Interactive Turkish course (A0–C2) with Arabic, English and Turkish interfaces | [▶ Demo](https://mo-badawi.github.io/sarman/) |
 | [**Sakan**](https://github.com/Mo-Badawi/Sakan) | Short-term student housing in Palestine: book a room near campus by the night or week | [▶ Demo](https://mo-badawi.github.io/Sakan/) |
-| [**Exam Hall English**](https://github.com/Mo-Badawi/exam-hall) | English exam preparation with lessons, a daily plan and three full mock exams | [▶ Demo](https://mo-badawi.github.io/exam-hall/) |
+| [**Exam Hall English**](https://github.com/Mo-Badawi/exam-hall) | English exam preparation with lessons, a daily plan and nine full mock exams | [▶ Demo](https://mo-badawi.github.io/exam-hall/) |
 | [**Rihla**](https://github.com/Mo-Badawi/rihla) | Travel milestone app that starts with 117 places in Istanbul | [▶ Demo](https://mo-badawi.github.io/rihla/) |
 | [**Sporelight**](https://github.com/Mo-Badawi/sporelight) | Pixel-art browser platformer for phone and PC | [▶ Demo](https://mo-badawi.github.io/sporelight/) |
 | [**Study Night – Testing & Optimization**](https://github.com/Mo-Badawi/Front-End-Web-Development) | Mocha unit tests, Cypress E2E tests and a Parcel/Gulp build for a flashcard app | — |
-| [**Data Structure Course**](https://github.com/Mo-Badawi/Data-Structure) | Data structures course from zero to hero | [▶ Demo](https://mo-badawi.github.io/Data-Structure/) |
-| [**Data Structure Game**](https://github.com/Mo-Badawi/Data-Structure-Game) | Game that helps beginners learn data structures | [▶ Demo](https://mo-badawi.github.io/Data-Structure-Game/) |
 
 ---
 
