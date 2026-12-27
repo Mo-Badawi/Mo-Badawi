@@ -11,6 +11,7 @@ I write test plans, test cases, RTMs and bug reports, and I build automation sui
 
 | Project | What it shows | Stack |
 |---------|---------------|-------|
+| [**QA OPS Academy**](https://github.com/Mo-Badawi/qa-ops-academy) | Free software testing course I built: 28 modules, 423 lessons and hands-on labs for finding, proving and reporting real defects. [▶ Demo](https://mo-badawi.github.io/qa-ops-academy/) | JavaScript · Playwright · Selenium · k6 |
 | [**OrangeHRM Automation**](https://github.com/Mo-Badawi/OrangeHRM_Automation_Testing) | Selenium test suite for the OrangeHRM Admin module, plus a full QA documentation set | Java · Selenium · TestNG · Maven |
 | [**Tasks.org Mobile Automation**](https://github.com/Mo-Badawi/TasksOrg-Mobile-Automation-Testing) | Appium UI automation for an Android to-do app | Java · Appium · TestNG |
 | [**Contact List API Testing**](https://github.com/Mo-Badawi/Contact-List-API-Testing) | Postman tests for a REST API: auth, CRUD, negative cases | Postman |
