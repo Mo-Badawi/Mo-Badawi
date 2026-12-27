@@ -23,7 +23,6 @@ I write test plans, test cases, RTMs and bug reports, and I build automation sui
 | Project | Description | Live |
 |---------|-------------|------|
 | [**Sarman**](https://github.com/Mo-Badawi/sarman) | Interactive Turkish course (A0–C2) with Arabic, English and Turkish interfaces | [▶ Demo](https://mo-badawi.github.io/sarman/) |
-| [**Sakan**](https://github.com/Mo-Badawi/Sakan) | Short-term student housing in Palestine: book a room near campus by the night or week | [▶ Demo](https://mo-badawi.github.io/Sakan/) |
 | [**Exam Hall English**](https://github.com/Mo-Badawi/exam-hall) | English exam preparation with lessons, a daily plan and nine full mock exams | [▶ Demo](https://mo-badawi.github.io/exam-hall/) |
 | [**Rihla**](https://github.com/Mo-Badawi/rihla) | Travel milestone app that starts with 117 places in Istanbul | [▶ Demo](https://mo-badawi.github.io/rihla/) |
 | [**Sporelight**](https://github.com/Mo-Badawi/sporelight) | Pixel-art browser platformer for phone and PC | [▶ Demo](https://mo-badawi.github.io/sporelight/) |
